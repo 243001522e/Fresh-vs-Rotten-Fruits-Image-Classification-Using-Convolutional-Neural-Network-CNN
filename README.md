@@ -43,8 +43,6 @@ Python 3.13, TensorFlow/Keras, NumPy, Pillow, scikit-learn, Matplotlib, Seaborn 
 ## 4. Folder structure
 ```
 Fresh_vs_Rotten_Fruits__Image_Classification_Using_Convolutional_Neural_Network_CNN_.ipynb
-README.md
-results/    accuracy and loss graphs, confusion matrix, sample prediction
 ```
 
 ## 5. Installation
